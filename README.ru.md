@@ -4,6 +4,8 @@
 
 [English](README.md)
 
+![Fielddraft](fielddraft.png)
+
 ## Запуск
 
 - **Windows:** распакуйте [переносимый выпуск](https://github.com/hilsetapp/fielddraft/raw/refs/heads/main/downloads/Fielddraft-Windows-x64.zip), откройте Fielddraft.exe и выберите папку рукописи.

@@ -4,6 +4,8 @@ Portable offline writing desk for a folder of Markdown chapters. Open a folder o
 
 [Русский](README.ru.md)
 
+![Fielddraft](fielddraft.png)
+
 ## Run
 
 - **Windows:** download and extract the [portable release](https://github.com/hilsetapp/fielddraft/raw/refs/heads/main/downloads/Fielddraft-Windows-x64.zip). Open Fielddraft.exe and choose your manuscript folder.
